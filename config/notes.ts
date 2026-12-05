@@ -27,7 +27,7 @@ When you stream token chunks directly into audio synthesizers via Vapi and OpenA
   },
   {
     date: "Feb 2026",
-    body: `Lessons on Codebase RAG with Gemini & pgvector (GitIntellect):
+    body: `Lessons on Codebase RAG with Gemini & pgvector (Engram):
 
 Naive character-based chunking fails on code. A function split across chunks loses all contextual semantic meaning.
 
